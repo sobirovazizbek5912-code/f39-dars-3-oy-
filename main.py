@@ -1,0 +1,2 @@
+s="book"
+print(s)
